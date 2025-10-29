@@ -1,0 +1,252 @@
+[
+  {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "name_kr": "애플",
+    "type": "stock",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["ai", "consumer_electronics", "smartphone"],
+    "keywords": ["Apple", "아이폰", "iPhone", "Mac", "iPad", "애플"]
+  },
+  {
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "name_kr": "마이크로소프트",
+    "type": "stock",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["ai", "cloud", "software"],
+    "keywords": ["Microsoft", "마이크로소프트", "Azure", "Windows", "Office"]
+  },
+  {
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "name_kr": "구글",
+    "type": "stock",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["ai", "cloud", "search"],
+    "keywords": ["Google", "구글", "Alphabet", "알파벳", "YouTube"]
+  },
+  {
+    "ticker": "AMZN",
+    "name": "Amazon.com Inc.",
+    "name_kr": "아마존",
+    "type": "stock",
+    "country": "US",
+    "sector": "Consumer Cyclical",
+    "themes": ["cloud", "e-commerce", "ai"],
+    "keywords": ["Amazon", "아마존", "AWS", "Prime"]
+  },
+  {
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "name_kr": "엔비디아",
+    "type": "stock",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["ai", "semiconductor", "gpu"],
+    "keywords": ["NVIDIA", "엔비디아", "GPU", "AI칩", "반도체"]
+  },
+  {
+    "ticker": "TSLA",
+    "name": "Tesla Inc.",
+    "name_kr": "테슬라",
+    "type": "stock",
+    "country": "US",
+    "sector": "Consumer Cyclical",
+    "themes": ["ev", "battery", "renewable"],
+    "keywords": ["Tesla", "테슬라", "전기차", "EV", "배터리"]
+  },
+  {
+    "ticker": "META",
+    "name": "Meta Platforms Inc.",
+    "name_kr": "메타",
+    "type": "stock",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["ai", "metaverse", "social_media"],
+    "keywords": ["Meta", "메타", "Facebook", "페이스북", "Instagram", "WhatsApp", "메타버스"]
+  },
+  {
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices Inc.",
+    "name_kr": "AMD",
+    "type": "stock",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["ai", "semiconductor", "chip"],
+    "keywords": ["AMD", "Ryzen", "EPYC", "반도체", "칩"]
+  },
+  {
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "name_kr": "인텔",
+    "type": "stock",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["semiconductor", "chip"],
+    "keywords": ["Intel", "인텔", "반도체", "CPU"]
+  },
+  {
+    "ticker": "IBM",
+    "name": "International Business Machines",
+    "name_kr": "IBM",
+    "type": "stock",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["ai", "quantum", "cloud"],
+    "keywords": ["IBM", "양자컴퓨터", "Quantum", "Watson", "AI"]
+  },
+  {
+    "ticker": "005930.KS",
+    "name": "Samsung Electronics",
+    "name_kr": "삼성전자",
+    "type": "stock",
+    "country": "KR",
+    "sector": "Technology",
+    "themes": ["semiconductor", "smartphone", "ai"],
+    "keywords": ["삼성전자", "Samsung", "갤럭시", "Galaxy", "반도체", "메모리"]
+  },
+  {
+    "ticker": "000660.KS",
+    "name": "SK Hynix",
+    "name_kr": "SK하이닉스",
+    "type": "stock",
+    "country": "KR",
+    "sector": "Technology",
+    "themes": ["semiconductor", "memory", "ai"],
+    "keywords": ["SK하이닉스", "SK Hynix", "HBM", "메모리", "반도체"]
+  },
+  {
+    "ticker": "035420.KS",
+    "name": "NAVER Corporation",
+    "name_kr": "네이버",
+    "type": "stock",
+    "country": "KR",
+    "sector": "Technology",
+    "themes": ["ai", "search", "cloud"],
+    "keywords": ["네이버", "NAVER", "라인", "LINE", "클로바", "Clova"]
+  },
+  {
+    "ticker": "035720.KS",
+    "name": "Kakao Corporation",
+    "name_kr": "카카오",
+    "type": "stock",
+    "country": "KR",
+    "sector": "Technology",
+    "themes": ["ai", "platform"],
+    "keywords": ["카카오", "Kakao", "카카오톡", "KakaoTalk"]
+  },
+  {
+    "ticker": "373220.KS",
+    "name": "LG Energy Solution",
+    "name_kr": "LG에너지솔루션",
+    "type": "stock",
+    "country": "KR",
+    "sector": "Industrials",
+    "themes": ["battery", "ev", "renewable"],
+    "keywords": ["LG에너지솔루션", "LG Energy", "배터리", "전기차", "2차전지"]
+  },
+  {
+    "ticker": "QQQ",
+    "name": "Invesco QQQ Trust",
+    "name_kr": "나스닥100 ETF",
+    "type": "etf",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["tech", "growth", "nasdaq"],
+    "keywords": ["QQQ", "나스닥", "NASDAQ", "기술주", "빅테크"]
+  },
+  {
+    "ticker": "SPY",
+    "name": "SPDR S&P 500 ETF",
+    "name_kr": "S&P500 ETF",
+    "type": "etf",
+    "country": "US",
+    "sector": "Diversified",
+    "themes": ["index", "diversified"],
+    "keywords": ["SPY", "S&P500", "S&P 500", "미국주식", "인덱스"]
+  },
+  {
+    "ticker": "VOO",
+    "name": "Vanguard S&P 500 ETF",
+    "name_kr": "뱅가드 S&P500",
+    "type": "etf",
+    "country": "US",
+    "sector": "Diversified",
+    "themes": ["index", "diversified"],
+    "keywords": ["VOO", "Vanguard", "뱅가드", "S&P500"]
+  },
+  {
+    "ticker": "SOXX",
+    "name": "iShares Semiconductor ETF",
+    "name_kr": "반도체 ETF",
+    "type": "etf",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["semiconductor", "chip", "ai"],
+    "keywords": ["SOXX", "반도체", "Semiconductor", "칩", "AI반도체"]
+  },
+  {
+    "ticker": "SMH",
+    "name": "VanEck Semiconductor ETF",
+    "name_kr": "반도체 ETF",
+    "type": "etf",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["semiconductor", "chip"],
+    "keywords": ["SMH", "반도체", "Semiconductor"]
+  },
+  {
+    "ticker": "QTUM",
+    "name": "Defiance Quantum ETF",
+    "name_kr": "양자컴퓨팅 ETF",
+    "type": "etf",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["quantum", "emerging_tech", "ai"],
+    "keywords": ["QTUM", "양자컴퓨터", "Quantum", "양자", "큐비트"]
+  },
+  {
+    "ticker": "BOTZ",
+    "name": "Global X Robotics & AI ETF",
+    "name_kr": "로봇·AI ETF",
+    "type": "etf",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["robotics", "ai", "automation"],
+    "keywords": ["BOTZ", "로봇", "Robotics", "AI", "자동화"]
+  },
+  {
+    "ticker": "ARKK",
+    "name": "ARK Innovation ETF",
+    "name_kr": "ARK 혁신 ETF",
+    "type": "etf",
+    "country": "US",
+    "sector": "Technology",
+    "themes": ["innovation", "disruptive", "ai"],
+    "keywords": ["ARKK", "ARK", "혁신", "캐시우드"]
+  },
+  {
+    "ticker": "ICLN",
+    "name": "iShares Clean Energy ETF",
+    "name_kr": "청정에너지 ETF",
+    "type": "etf",
+    "country": "US",
+    "sector": "Energy",
+    "themes": ["renewable", "solar", "clean_energy"],
+    "keywords": ["ICLN", "청정에너지", "Clean Energy", "태양광", "재생에너지"]
+  },
+  {
+    "ticker": "LIT",
+    "name": "Global X Lithium & Battery Tech ETF",
+    "name_kr": "리튬·배터리 ETF",
+    "type": "etf",
+    "country": "US",
+    "sector": "Materials",
+    "themes": ["battery", "lithium", "ev"],
+    "keywords": ["LIT", "리튬", "Lithium", "배터리", "2차전지"]
+  }
+]
